@@ -146,3 +146,4 @@ thread-4 finished! Result: 15
 Thread main finished
 ```
 Note that the output, main() thread finished it's executions last. Try to understand the example via looking into output.
+join() method throws an InterruptedException - if any thread has interrupted the current thread. The interrupted status of the current thread is cleared when this exception is thrown.
