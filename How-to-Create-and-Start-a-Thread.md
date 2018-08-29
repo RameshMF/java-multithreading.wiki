@@ -5,6 +5,7 @@ An application that creates an instance of Thread must provide the code that wil
 
 ## 1. Implementing the java.lang.Runnable interface
 The Runnable interface defines a single method, run, meant to contain the code executed in the thread. The Runnable object is passed to the Thread constructor.
+
 Let's demonstrate how to use Runnable interface with an example.
 
 First, create a Task or WorkerThread using Runnable interface.
