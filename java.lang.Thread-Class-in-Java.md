@@ -480,3 +480,5 @@ Thread Name :: WorkerThread3
 Thread main finished
 Thread Name :: WorkerThread4
 ```
+## Reference
+https://docs.oracle.com/javase/8/docs/api/java/lang/Thread.html
