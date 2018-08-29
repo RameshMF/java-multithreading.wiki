@@ -7,11 +7,11 @@ ThreadLocal instances are typically private static fields in classes that wish t
 ThreadLocal() - Creates a thread local variable.
 
 ## ThreadLocal Class Methods
-* T	get() - Returns the value in the current thread's copy of this thread-local variable.
-* protected T	initialValue() - Returns the current thread's "initial value" for this thread-local variable.
-* void	remove() - Removes the current thread's value for this thread-local variable.
-* void	set(T value) - Sets the current thread's copy of this thread-local variable to the specified value.
-* static <S> ThreadLocal<S>	withInitial(Supplier<? extends S> supplier) - Creates a thread local variable.
+* _T	get()_ - Returns the value in the current thread's copy of this thread-local variable.
+* _protected T	initialValue()_ - Returns the current thread's "initial value" for this thread-local variable.
+* _void	remove()_ - Removes the current thread's value for this thread-local variable.
+* _void	set(T value)_ - Sets the current thread's copy of this thread-local variable to the specified value.
+* _static <S> ThreadLocal<S> withInitial(Supplier<? extends S> supplier)_ - Creates a thread local variable.
 
 ## ThreadLocal Class Example
 
