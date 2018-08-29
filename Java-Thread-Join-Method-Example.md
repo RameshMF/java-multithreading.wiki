@@ -1,6 +1,7 @@
 ## Thread join() method Overview
 The join() method waits for a thread to die. In other words, it causes the currently running threads to stop executing until the thread it joins with completes its task.
-three overloaded versions of join methods are provided
+
+Three overloaded versions of join methods are provided
 1. void	join() - Waits for this thread to die.
 1. void	join(long millis) - Waits at most millis milliseconds for this thread to die.
 1. void	join(long millis, int nanos) - Waits at most millis milliseconds plus nanos nanoseconds for this thread to die.
