@@ -52,3 +52,7 @@ Cancelling task running in thread Thread-0
 After Thread.interrupted() call, JVM reset the interrupted value to: false
 ```
 Note that the here the TASK is being terminated, not the thread.
+
+## Reference
+
+https://docs.oracle.com/javase/tutorial/essential/concurrency/interrupt.html
