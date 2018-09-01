@@ -1,5 +1,17 @@
-In the previous tutorial, we learned how to create threads in Java by extending the Thread class or implementing the Runnable interface. This works well for small applications, but in large-scale applications, it makes sense to separate thread management and creation from the rest of the application. Objects that encapsulate these functions are known as executors.
+Usually, when you develop a simple, concurrent-programming application in Java, you create some Runnable objects and then create the corresponding Thread objects to execute them. If you have to develop a program that runs a lot of concurrent tasks, this approach has the following disadvantages:
+1. You have to implement all the code-related information to the management of the Thread objects (creation, ending, obtaining results).
+2. You create a Thread object per task. If you have to execute a big number of tasks, this can affect the throughput of the application.
+3. You have to control and manage efficiently the resources of the computer. If you create too many threads, you can saturate the system.
 
+Since Java 5, the Java concurrency API provides a mechanism that aims at resolving problems. This mechanism is called the Executor framework and is around the Executor interface, its subinterface ExecutorService,_ScheduledExecutorService_ and the ThreadPoolExecutor class that implements both interfaces.
+
+This mechanism separates the task creation and its execution. With an executor, you only have to implement the Runnable objects and send them to the executor. It is responsible for their execution, instantiation, and running with necessary threads. But it goes beyond that and improves performance using a pool of threads. When you send a task to the executor, it tries to use a pooled thread for the execution of this task, to avoid continuous spawning of threads.
+
+Another important advantage of the Executor framework is the Callable interface. It's similar to the Runnable interface, but offers two improvements, which are as follows:
+1. The main method of this interface, named call(), may return a result.
+2. When you send a Callable object to an executor, you get an object that implements the Future interface. You can use this object to control the status and the result of the Callable object.
+
+Let's understand Executor framework in depth with all the interfaces and it's implementations.
 ## Executor Interfaces
 
 The java.util.concurrent package defines three executor interfaces:
