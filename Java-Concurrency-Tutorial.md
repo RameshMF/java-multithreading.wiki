@@ -1,7 +1,6 @@
-Usually, when you develop a simple, concurrent-programming application in Java, you create some Runnable objects and then create the corresponding Thread objects to execute them. If you have to develop a program that runs a lot of concurrent tasks, this approach has the following disadvantages:
-1. You have to implement all the code-related information to the management of the Thread objects (creation, ending, obtaining results).
-2. You create a Thread object per task. If you have to execute a big number of tasks, this can affect the throughput of the application.
-3. You have to control and manage efficiently the resources of the computer. If you create too many threads, you can saturate the system.
+In previous tutorial, we have learned the low-level APIs that have been part of the Java platform from the very beginning. These APIs are adequate for very basic tasks, but higher-level building blocks are needed for more advanced tasks. This is especially true for massively concurrent applications that fully exploit today's multiprocessor and multi-core systems.
+
+In this tutorial we'll look at some of the high-level concurrency features introduced with version 5.0 of the Java platform. Most of these features are implemented in the new _java.util.concurrent_ packages. There are also new concurrent data structures in the Java Collections Framework.
 
 Since Java 5, the Java concurrency API provides a mechanism that aims at resolving problems. This mechanism is called the Executor framework and is around the Executor interface, its subinterface ExecutorService,_ScheduledExecutorService_ and the ThreadPoolExecutor class that implements both interfaces.
 
@@ -11,10 +10,10 @@ Another important advantage of the Executor framework is the Callable interface.
 1. The main method of this interface, named call(), may return a result.
 2. When you send a Callable object to an executor, you get an object that implements the Future interface. You can use this object to control the status and the result of the Callable object.
 
-Let's understand Executor framework in depth with all the interfaces and it's implementations.
+Let's understanthe d Executor framework in depth with all the interfaces and it's implementations.
 ## Executor Interfaces
 
-The java.util.concurrent package defines three executor interfaces:
+The _java.util.concurrent_ package defines three executor interfaces:
 
 1. _Executor_, a simple interface that supports launching new tasks.
 1. _ExecutorService_, a subinterface of Executor, which adds features that help manage the lifecycle, both of the individual tasks and of the executor itself.
