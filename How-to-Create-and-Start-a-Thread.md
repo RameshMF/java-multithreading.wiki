@@ -32,7 +32,7 @@ public class WorkerThread implements Runnable {
 	}
 }
 ```
-Second, let's see how to use WorkedThread in main thread. in this example main() method is main thread which will create aonther using Above WorkerThread class.
+Second, let's see how to use WorkedThread in main thread. in this example, main() method is main thread which will create another using Above _WorkerThread_ class.
 ```java
 public class InstantiateUsingRunnable {
 	
@@ -131,9 +131,9 @@ Inside  : Thread-0
 ## 2. Extending the java.lang.Thread class
 You can create a new thread simply by extending your class from java.lang.Thread and overriding it’s run() method.
 
-The run() method contains the code that is executed inside the new thread. Once a thread is created, you can start it by calling the start() method.
+The _run()_ method contains the code that is executed inside the new thread. Once a thread is created, you can start it by calling the start() method.
 
-Let's demonstrate how to create and start a Thread by extending java.lang.Thread class. In this example main() method is main thread, we will create and start the WorkerThread in main thread.
+Let's demonstrate how to create and start a Thread by extending _java.lang.Thread_ class. In this example main() method is main thread, we will create and start the WorkerThread in main thread.
 
 Let's first create WorkerThread class which extends java.lang.Thread class.
 ```java
@@ -237,5 +237,5 @@ The first method, where you create a thread by extending from _Thread_ class is 
 
 Also, If you follow good design practice, Inheritance is meant for extending the functionality of the parent class, but when you create a thread, you don’t extend the functionality of Thread class, you merely provide the implementation of run() method.
 
-So, In general, You should always use _Runnable_ object to create a thread. This method is more flexible. It allows your class to extend from any other class. Also, you can use anonymous class syntax and Java 8’s lambda expression with Runnable to make your code more concise.
+So, In general, You should always use a _Runnable_ object to create a thread. This method is more flexible. It allows your class to extend from any other class. Also, you can use anonymous class syntax and Java 8’s lambda expression with Runnable to make your code more concise.
 
