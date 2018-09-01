@@ -1,6 +1,6 @@
-java.lang.Thread class provides _isAlive()_ method to test if this thread is alive or not. A thread is alive if it has been started and has not yet died.
+In this article, we will learn java.lang.Thread class provides _isAlive()_ method to test if this thread is alive or not. A thread is alive if it has been started and has not yet died.
 
-In this article, we will discuss the usage of _isAlive()_ method with example.
+In this article, we will discuss the usage of _isAlive()_ method with an example.
 ## Thread is isAlive Method Example
 
 1. Let's create two threads
