@@ -1,3 +1,5 @@
+In this article, we will learn about Thread Class and it's methodss with examples.
+
 Thread creates a new thread of execution. It implements the Runnable interface. The Java Virtual Machine allows an application to have multiple threads of execution running concurrently.
 
 ## Thread Class Constructors
