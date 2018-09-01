@@ -1,3 +1,5 @@
+In this article, we will learn how to use and different version of join() methods in thread management. The join() method waits for a thread to die.
+
 ## Thread join() method Overview
 The join() method waits for a thread to die. In other words, it causes the currently running threads to stop executing until the thread it joins with completes its task.
 
@@ -7,7 +9,7 @@ Three overloaded versions of join methods are provided
 1. void	join(long millis, int nanos) - Waits at most millis milliseconds plus nanos nanoseconds for this thread to die.
 
 ## Thread join() Method Example
-We will first create a Task which will calculates the sum of 1-5 numbers(maintained in for loop).
+We will first create a Task which will calculate the sum of 1-5 numbers(maintained in for loop).
 In the main thread lets create 4 tasks:
 ```java
 final Task task1 = new Task(500l);
