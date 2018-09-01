@@ -7,7 +7,22 @@ Each thread have a priority. Priorities are represented by a number between 1 an
 1. public static int MAX_PRIORITY
 Default priority of a thread is 5 (NORM_PRIORITY). The value of MIN_PRIORITY is 1 and the value of MAX_PRIORITY is 10.
 
-## Example of priority of a Thread
+
+## setPriority(int newPriority) Method Overview
+
+* setPriority(int newPriority) - changes the priority of this thread.
+
+First, the checkAccess method of this thread is called with no arguments. This may result in throwing a _SecurityException_. 
+
+Otherwise, the priority of this thread is set to the smaller of the specified _newPriority_ and the maximum permitted priority of the thread's thread group.
+
+**Parameters:** _newPriority_ priority to set this thread to.
+
+**Throws:**
+IllegalArgumentException - If the priority is not in the range MIN_PRIORITY to MAX_PRIORITY.
+SecurityException - if the current thread cannot modify this thread.
+
+## Set Priority to a Thread Example
 ```java
 public class ThreadPriorityExample {
 	public static void main(final String[] args) {
