@@ -55,7 +55,7 @@ The executor implementations in java.util.concurrent are designed to make full u
 ## The ExecutorService Interface
 The ExecutorService interface supplements execute with a similar, but more versatile submit method. Like execute, submit accepts Runnable objects, but also accepts Callable objects, which allow the task to return a value. The submit method returns a Future object, which is used to retrieve the Callable return value and to manage the status of both Callable and Runnable tasks.
 
-ExecutorService also provides methods for submitting large collections of Callable objects. Finally, ExecutorService provides a number of methods for managing the shutdown of the executor. To support immediate shutdown, tasks should handle interrupts correctly.
+ExecutorService also provides methods for submitting large collections of Callable objects. Finally, ExecutorService provides a number of methods for managing the shutdown of the executor. To support an immediate shutdown, tasks should handle interrupts correctly.
 
 ```java
 /**
@@ -97,7 +97,7 @@ Thread main finished
 [pool-1-thread-1] Message 4
 ```
 The above example shows how to create an executor service and execute a task inside the executor. We use the Executors.newSingleThreadExecutor() method to create an ExecutorService that uses a single worker thread for executing tasks. 
-Note that we have used execute() method to execute task
+
 ```java
 executorService.execute(task);
 ```
@@ -219,7 +219,7 @@ The schedule() methods create tasks with various delays and return a task object
 
 Commands submitted using the Executor.execute(Runnable) and ExecutorService submit methods are scheduled with a requested delay of zero. Zero and negative delays (but not periods) are also allowed in schedule methods, and are treated as requests for immediate execution. 
 
-Let's understand methods of ScheduledExecutorService Interface with an example.
+Let's understand the methods of ScheduledExecutorService Interface with an example.
 
 ```java
 public class SchedulingTasksWithScheduledThreadPool {
