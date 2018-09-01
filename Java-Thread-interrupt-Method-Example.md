@@ -1,3 +1,4 @@
+In this tutorial, we will learn how to interrupt a running thread in multi-threading applications.
 ## Thread.interrupt() method Overview
 An interrupt is an indication to a thread that it should stop what it is doing and do something else. It's up to the programmer to decide exactly how a thread responds to an interrupt, but it is very common for the thread to terminate. 
 
