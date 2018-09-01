@@ -1,3 +1,5 @@
+In this article, we will learn about Runnable interface and it's usage with examples.
+
 The Runnable interface should be implemented by any class whose instances are intended to be executed by a thread. The Runnable interface defines a single method, run, meant to contain the code executed in the thread. The Runnable object is passed to the Thread constructor.
 
 ## Runnable Interface Source Code in Java Library
