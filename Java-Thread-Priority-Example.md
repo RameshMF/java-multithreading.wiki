@@ -1,3 +1,5 @@
+In this recipe, we will learn how to priorities a threads in a Java application
+
 Each thread have a priority. Priorities are represented by a number between 1 and 10. In most cases, thread schedular schedules the threads according to their priority (known as preemptive scheduling). But it is not guaranteed because it depends on JVM specification that which scheduling it chooses.
 3 constants defined in Thread class:
 1. public static int MIN_PRIORITY
