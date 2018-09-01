@@ -1,3 +1,5 @@
+In this article, we will learn how to create and run a thread in a Java application.
+
 ## Defining and Starting a Thread
 An application that creates an instance of Thread must provide the code that will run in that thread. Java provides two ways to create a thread programmatically.
 1. Implementing the java.lang.Runnable interface.
