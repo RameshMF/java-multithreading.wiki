@@ -11,7 +11,15 @@ Executors Utility class provides a list factory and utility methods are shown in
 
 diagram here
 
-Let's discuss few important utility methods of Executors class with example.
+
+In this article, we will discuss five important utility methods of Executors class with example.
+
+1. Executors.newFixedThreadPool(int nThreads) Method
+1. Executors.newSingleThreadExecutor() Method
+1. Executors.newCachedThreadPool() Method
+1. Executors.newScheduledThreadPool Method
+1. Executors.newSingleThreadScheduledExecutor() Method
+
 ### Executors.newCachedThreadPool() Method
 This method creates a thread pool that creates new threads as needed but will reuse previously constructed threads when they are available. These pools will typically improve the performance of programs that execute many short-lived asynchronous tasks.
 
@@ -93,8 +101,6 @@ ScheduledExecutorService scheduledExecutorService = Executors.newSingleThreadSch
 ```
 ## Executors.newSingleThreadScheduledExecutor() Method Example
 ```java
-package com.javaguides.corejava.lang;
-
 import java.util.Date;
 import java.util.concurrent.Executors;
 import java.util.concurrent.ScheduledExecutorService;
