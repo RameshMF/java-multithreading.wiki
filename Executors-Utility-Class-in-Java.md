@@ -99,7 +99,7 @@ Syntax:
 ```java
 ScheduledExecutorService scheduledExecutorService = Executors.newSingleThreadScheduledExecutor();
 ```
-## Executors.newSingleThreadScheduledExecutor() Method Example
+### Executors.newSingleThreadScheduledExecutor() Method Example
 ```java
 import java.util.Date;
 import java.util.concurrent.Executors;
