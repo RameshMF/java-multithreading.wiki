@@ -1,6 +1,16 @@
 In this article, we will discuss an important Java main() method interview questions with answers.
 
 As we know that Java main method is the entry point of any java program. Its syntax is always public static void main(String[] args). You can only change the name of String array argument, for example, you can change args to myStringArgs.
+## Java main() Method Interview Questions with Answers
+We will discuss below 8 Java main() interview questions and answers:
+1. Why the main() method is public static?
+2. Can we overload main() method in Java?
+3. Can we declare main() method as private or protected or with no access modifier?
+4. Can we declare main() method as a non-static?
+5. Can we change the return type of main() method?
+6. Can main() method take an argument other than String array?
+7. Can we run define Java Class without main() method?
+8. Can we make the main final in Java ?
 
 ## 1.  Why the main() method is public static?
 If main() method is declared non-static then JVM (Java Virtual Machine) cannot call it without creating an instance of the class which contains the main() method.
